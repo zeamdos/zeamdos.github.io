@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #020E28;
+  --cream: #FFF3DD;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--navy);
+  color: var(--cream);
+}
+
+body {
+  background-color: var(--navy);
+  color: var(--cream);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: var(--cream);
+  color: var(--navy);
+}
+
+/* Custom duotone scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--navy);
+  border-left: 2px solid var(--cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--cream);
+  border: 2px solid var(--navy);
+}
+
+.font-pixel-title {
+  font-family: var(--font-pixel-title), monospace;
+}
+
+.font-pixel-ui {
+  font-family: var(--font-pixel-ui), monospace;
+}
+
+.font-sans-clean {
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+/* Strict Duotone Theme Surfaces */
+.surface-navy {
+  background-color: var(--navy);
+  color: var(--cream);
+}
+
+.surface-cream {
+  background-color: var(--cream);
+  color: var(--navy);
+}
+
+/* Retro Pixel Window Shadows (strictly #020E28 and #FFF3DD) */
+.pixel-box-cream {
+  background-color: var(--cream);
+  color: var(--navy);
+  border: 3px solid var(--navy);
+  box-shadow: 6px 6px 0px var(--navy);
+}
+
+.pixel-box-navy {
+  background-color: var(--navy);
+  color: var(--cream);
+  border: 3px solid var(--cream);
+  box-shadow: 6px 6px 0px var(--cream);
+}
+
+.pixel-btn-cream {
+  background-color: var(--cream);
+  color: var(--navy);
+  border: 3px solid var(--navy);
+  box-shadow: 4px 4px 0px var(--navy);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease, color 0.12s ease;
+}
+
+.pixel-btn-cream:hover {
+  background-color: var(--navy);
+  color: var(--cream);
+  border-color: var(--cream);
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px var(--cream);
+}
+
+.pixel-btn-navy {
+  background-color: var(--navy);
+  color: var(--cream);
+  border: 3px solid var(--cream);
+  box-shadow: 4px 4px 0px var(--cream);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease, color 0.12s ease;
+}
+
+.pixel-btn-navy:hover {
+  background-color: var(--cream);
+  color: var(--navy);
+  border-color: var(--navy);
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px var(--navy);
+}
+
+/* Clean solid duotone surfaces */
+.pixel-stars-navy {
+  background-color: var(--navy);
+}
+
+.pixel-dots-cream {
+  background-color: var(--cream);
+}
+
+/* Marquee animation */
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 26s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Pixel blink */
+@keyframes pixel-blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+.animate-pixel-blink {
+  animation: pixel-blink 0.9s steps(1) infinite;
+}
