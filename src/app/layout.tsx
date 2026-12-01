@@ -22,6 +22,14 @@ export const metadata: Metadata = {
   title: "Nardos Regassa — Full Stack & AI Engineer",
   description:
     "Portfolio of Nardos Regassa Tesfaye — Computer Science at Addis Ababa University, Full Stack & AI Intern at Pixel Addis Solutions, AI & Solution Engineering Intern at PRIDE AI.",
+  openGraph: {
+    title: "Nardos Regassa — Full Stack & AI Engineer",
+    description:
+      "Full Stack & AI Engineer building scalable web applications, bilingual platforms, and AI-driven business solutions.",
+    url: "https://zeamdos.github.io/",
+    siteName: "Nardos Regassa",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
