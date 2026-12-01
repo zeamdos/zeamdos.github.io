@@ -22,9 +22,21 @@ export function GameNavbar() {
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 py-4 flex flex-wrap items-center justify-between gap-4">
         <a
           href="#top"
-          className="font-pixel-title text-xs sm:text-sm tracking-wide text-[#FFF3DD]"
+          className="font-pixel-title text-xs sm:text-sm tracking-wide text-[#FFF3DD] flex items-center gap-2.5"
         >
-          NARDOS.DEV
+          <span
+            className="w-7 h-7 rounded-md border border-[#FFF3DD]/40 bg-[#FFF3DD] text-[#020E28] flex items-center justify-center shrink-0"
+            aria-hidden="true"
+          >
+            <svg viewBox="0 0 16 16" className="w-4 h-4 fill-current">
+              <rect x="3" y="3" width="2" height="10" />
+              <rect x="11" y="3" width="2" height="10" />
+              <rect x="5" y="5" width="2" height="2" />
+              <rect x="7" y="7" width="2" height="2" />
+              <rect x="9" y="9" width="2" height="2" />
+            </svg>
+          </span>
+          <span>NARDOS</span>
         </a>
 
         <nav className="flex flex-wrap items-center gap-1 sm:gap-2">
@@ -37,7 +49,7 @@ export function GameNavbar() {
             <a
               key={item.href}
               href={item.href}
-              className="px-3 py-2 rounded-md font-pixel-title text-[10px] sm:text-xs text-[#FFF3DD]/85 hover:text-[#020E28] hover:bg-[#FFF3DD] transition-colors"
+              className="px-3.5 py-1.5 rounded-md font-mono-tech text-xs sm:text-sm text-[#FFF3DD]/80 hover:text-[#020E28] hover:bg-[#FFF3DD] transition-colors"
             >
               {item.label}
             </a>

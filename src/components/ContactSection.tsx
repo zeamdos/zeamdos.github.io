@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { CONTACT_LINKS } from "@/data/portfolio";
+import { GameCanvasBg } from "./GameCanvasBg";
 
 export function ContactSection() {
   const [name, setName] = useState("");
@@ -69,9 +70,10 @@ export function ContactSection() {
   return (
     <section
       id="contact"
-      className="surface-navy py-20 sm:py-28 px-6 sm:px-10 lg:px-12 w-full"
+      className="relative overflow-hidden surface-navy py-20 sm:py-28 px-6 sm:px-10 lg:px-12 w-full"
     >
-      <div className="max-w-7xl mx-auto">
+      <GameCanvasBg dotColor="#FFF3DD" count={60} />
+      <div className="relative z-10 max-w-7xl mx-auto">
         {/* Section Header */}
         <div className="mb-14 flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#FFF3DD]/20 pb-6">
           <div>
@@ -92,7 +94,7 @@ export function ContactSection() {
           <div className="lg:col-span-7 card-on-navy p-6 sm:p-8">
             <form onSubmit={handleSubmit} className="space-y-6">
               <div>
-                <h3 className="font-pixel-title text-base sm:text-lg leading-relaxed text-[#FFF3DD] mb-2">
+                <h3 className="font-sans-rect font-bold text-xl sm:text-2xl text-[#FFF3DD] mb-1">
                   Send a Message
                 </h3>
                 <p className="font-sans-rect text-base text-[#FFF3DD]/75">
@@ -190,14 +192,14 @@ export function ContactSection() {
                 <button
                   type="submit"
                   disabled={status === "sending"}
-                  className="btn-cream px-6 py-3.5 font-pixel-title text-xs uppercase tracking-wider cursor-pointer disabled:opacity-60"
+                  className="btn-cream px-7 py-3 font-mono-tech text-sm font-semibold uppercase tracking-wider cursor-pointer disabled:opacity-60"
                 >
                   {status === "sending" ? "Sending..." : "Send Message ->"}
                 </button>
                 <button
                   type="button"
                   onClick={handleReset}
-                  className="btn-navy-outline px-5 py-3.5 font-pixel-title text-xs uppercase tracking-wider cursor-pointer"
+                  className="btn-navy-outline px-5 py-3 font-mono-tech text-sm font-semibold uppercase tracking-wider cursor-pointer"
                 >
                   Clear
                 </button>
@@ -209,7 +211,7 @@ export function ContactSection() {
           <div className="lg:col-span-5 space-y-6">
             <div className="card-on-navy p-6 sm:p-8 space-y-6">
               <div>
-                <h3 className="font-pixel-title text-base sm:text-lg leading-relaxed text-[#FFF3DD] mb-2">
+                <h3 className="font-sans-rect font-bold text-xl sm:text-2xl text-[#FFF3DD] mb-1">
                   Direct Channels
                 </h3>
                 <p className="font-sans-rect text-base text-[#FFF3DD]/75">
@@ -263,9 +265,9 @@ export function ContactSection() {
         </div>
 
         {/* Clean Footer */}
-        <footer className="mt-20 pt-8 border-t border-[#FFF3DD]/15 flex flex-col sm:flex-row items-center justify-between gap-4 font-pixel-title text-[10px] sm:text-xs text-[#FFF3DD]/65">
-          <span>© 2026 NARDOS REGASSA TESFAYE</span>
-          <span>FULL STACK &amp; AI ENGINEER • ADDIS ABABA</span>
+        <footer className="mt-20 pt-8 border-t border-[#FFF3DD]/15 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono-tech text-xs sm:text-sm text-[#FFF3DD]/65">
+          <span>© 2026 Nardos Regassa Tesfaye</span>
+          <span>Full Stack &amp; AI Engineer • Addis Ababa</span>
         </footer>
       </div>
     </section>

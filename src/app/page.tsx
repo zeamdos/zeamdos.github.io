@@ -2,6 +2,7 @@ import React from "react";
 import { ContactSection } from "@/components/ContactSection";
 import { HeroTypewriter } from "@/components/HeroTypewriter";
 import { GameNavbar } from "@/components/GameHudClient";
+import { GameCanvasBg } from "@/components/GameCanvasBg";
 import { SkillsLoadout } from "@/components/SkillsLoadout";
 import {
   EXPERIENCES,
@@ -9,6 +10,7 @@ import {
   PLAYER_INFO,
   PROJECTS,
   SKILL_GROUPS,
+  withBasePath,
 } from "@/data/portfolio";
 
 export default function HomePage() {
@@ -20,8 +22,9 @@ export default function HomePage() {
       {/* =========================================================
           HERO SECTION (NAVY #020E28)
          ========================================================= */}
-      <section className="surface-navy py-16 sm:py-24 px-6 sm:px-10 lg:px-12 w-full">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <section className="relative overflow-hidden surface-navy py-16 sm:py-24 px-6 sm:px-10 lg:px-12 w-full">
+        <GameCanvasBg dotColor="#FFF3DD" count={85} />
+        <div className="relative z-10 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Left: Game-Vibe Pixel Typing Hero + Player Stats */}
           <div className="lg:col-span-8 space-y-6">
             <div className="inline-flex items-center gap-2.5 border border-[#FFF3DD]/30 rounded-full px-4 py-1.5 font-mono-tech text-xs sm:text-sm text-[#FFF3DD]/90">
@@ -39,27 +42,27 @@ export default function HomePage() {
 
             {/* Quick Player Stats Strip */}
             <div className="grid grid-cols-3 gap-4 max-w-xl pt-2">
-              <div className="card-on-navy px-4 py-3.5">
+              <div className="card-on-navy px-4 py-3">
                 <p className="font-mono-tech text-[11px] uppercase text-[#FFF3DD]/60">
                   Class
                 </p>
-                <p className="font-pixel-title text-[10px] sm:text-xs leading-relaxed text-[#FFF3DD] mt-1.5">
-                  Full Stack
+                <p className="font-mono-tech text-xs sm:text-sm font-bold text-[#FFF3DD] mt-0.5">
+                  Full Stack &amp; AI
                 </p>
               </div>
-              <div className="card-on-navy px-4 py-3.5">
+              <div className="card-on-navy px-4 py-3">
                 <p className="font-mono-tech text-[11px] uppercase text-[#FFF3DD]/60">
                   Shipped
                 </p>
-                <p className="font-pixel-title text-[10px] sm:text-xs leading-relaxed text-[#FFF3DD] mt-1.5">
-                  {PROJECTS.length} Builds
+                <p className="font-mono-tech text-xs sm:text-sm font-bold text-[#FFF3DD] mt-0.5">
+                  {PROJECTS.length} Missions
                 </p>
               </div>
-              <div className="card-on-navy px-4 py-3.5">
+              <div className="card-on-navy px-4 py-3">
                 <p className="font-mono-tech text-[11px] uppercase text-[#FFF3DD]/60">
-                  Guild
+                  University
                 </p>
-                <p className="font-pixel-title text-[10px] sm:text-xs leading-relaxed text-[#FFF3DD] mt-1.5">
+                <p className="font-mono-tech text-xs sm:text-sm font-bold text-[#FFF3DD] mt-0.5">
                   AAU CS &apos;28
                 </p>
               </div>
@@ -68,15 +71,22 @@ export default function HomePage() {
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <a
                 href="#projects"
-                className="btn-cream px-6 py-3.5 font-pixel-title text-xs uppercase tracking-wider"
+                className="btn-cream px-7 py-3.5 font-mono-tech text-sm font-semibold uppercase tracking-wider"
               >
-                VIEW PROJECTS -&gt;
+                View Projects -&gt;
+              </a>
+              <a
+                href={withBasePath("/Nardos_Regassa_Tesfaye_Resume.pdf")}
+                download="Nardos_Regassa_Tesfaye_Resume.pdf"
+                className="btn-navy-outline px-7 py-3.5 font-mono-tech text-sm font-semibold uppercase tracking-wider"
+              >
+                Download Resume ↓
               </a>
               <a
                 href="#contact"
-                className="btn-navy-outline px-6 py-3.5 font-pixel-title text-xs uppercase tracking-wider"
+                className="btn-navy-outline px-7 py-3.5 font-mono-tech text-sm font-semibold uppercase tracking-wider"
               >
-                CONTACT ME
+                Contact Me
               </a>
             </div>
           </div>
@@ -86,7 +96,7 @@ export default function HomePage() {
             <div className="w-full max-w-sm">
               <div className="rounded-2xl overflow-hidden border border-[#FFF3DD]/25 bg-[#FFF3DD]/5 p-2">
                 <img
-                  src="/images/nardos.jpg"
+                  src={withBasePath("/images/nardos.jpg")}
                   alt="Nardos Regassa Tesfaye"
                   className="w-full aspect-[4/5] object-cover object-center rounded-xl block"
                 />
@@ -141,7 +151,7 @@ export default function HomePage() {
                     {PLAYER_INFO.education.period}
                   </span>
                 </div>
-                <h3 className="font-pixel-title text-sm sm:text-base leading-relaxed text-[#020E28]">
+                <h3 className="font-sans-rect font-bold text-xl text-[#020E28]">
                   {PLAYER_INFO.education.school}
                 </h3>
                 <p className="font-sans-rect text-base font-medium text-[#020E28]/85">
@@ -185,9 +195,10 @@ export default function HomePage() {
          ========================================================= */}
       <section
         id="experience"
-        className="surface-navy py-20 sm:py-28 px-6 sm:px-10 lg:px-12 w-full"
+        className="relative overflow-hidden surface-navy py-20 sm:py-28 px-6 sm:px-10 lg:px-12 w-full"
       >
-        <div className="max-w-7xl mx-auto">
+        <GameCanvasBg dotColor="#FFF3DD" count={65} />
+        <div className="relative z-10 max-w-7xl mx-auto">
           <div className="mb-14 flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#FFF3DD]/20 pb-6">
             <div>
               <p className="font-mono-tech text-xs sm:text-sm uppercase tracking-widest mb-3 text-[#FFF3DD]/70">
@@ -218,7 +229,7 @@ export default function HomePage() {
                     </span>
                   </div>
 
-                  <h3 className="font-pixel-title text-sm sm:text-base text-[#FFF3DD] leading-relaxed mb-2">
+                  <h3 className="font-sans-rect font-bold text-xl sm:text-2xl text-[#FFF3DD] leading-snug mb-1.5">
                     {exp.role}
                   </h3>
                   <p className="font-mono-tech text-xs text-[#FFF3DD]/60 mb-5">
@@ -291,7 +302,7 @@ export default function HomePage() {
                     </span>
                   </div>
 
-                  <h3 className="font-pixel-title text-lg sm:text-xl leading-relaxed text-[#020E28] mb-3">
+                  <h3 className="font-sans-rect font-bold text-2xl sm:text-3xl text-[#020E28] mb-3">
                     {project.title}
                   </h3>
 
@@ -326,7 +337,7 @@ export default function HomePage() {
                       href={project.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="btn-dark inline-flex items-center gap-2 px-5 py-3 font-pixel-title text-[10px] sm:text-xs uppercase tracking-wider"
+                      className="btn-dark inline-flex items-center gap-2 px-5 py-2.5 font-mono-tech text-xs sm:text-sm font-semibold uppercase tracking-wider"
                     >
                       <span>Visit Live</span>
                       <span>-&gt;</span>
@@ -339,7 +350,7 @@ export default function HomePage() {
                   <div className="lg:col-span-7">
                     <div className="rounded-xl overflow-hidden border border-[#020E28]/20">
                       <img
-                        src={project.imageUrl}
+                        src={withBasePath(project.imageUrl)}
                         alt={`${project.title} website preview`}
                         className="w-full h-auto block"
                       />
@@ -355,7 +366,10 @@ export default function HomePage() {
                         preload="metadata"
                         className="w-full aspect-video block"
                       >
-                        <source src={project.videoUrl} type="video/webm" />
+                        <source
+                          src={withBasePath(project.videoUrl)}
+                          type="video/webm"
+                        />
                         Your browser does not support WebM video playback.
                       </video>
                     </div>
