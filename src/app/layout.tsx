@@ -1,11 +1,6 @@
 import type { Metadata } from "next";
-import { Geist, Press_Start_2P, Silkscreen } from "next/font/google";
+import { Press_Start_2P, Space_Grotesk, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-
-const geist = Geist({
-  subsets: ["latin"],
-  variable: "--font-sans",
-});
 
 const pressStart2P = Press_Start_2P({
   weight: "400",
@@ -13,16 +8,20 @@ const pressStart2P = Press_Start_2P({
   variable: "--font-pixel-title",
 });
 
-const silkscreen = Silkscreen({
-  weight: ["400", "700"],
+const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
-  variable: "--font-pixel-ui",
+  variable: "--font-sans",
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-mono",
 });
 
 export const metadata: Metadata = {
-  title: "Nardos Regassa — Full Stack Engineer",
+  title: "Nardos Regassa — Full Stack & AI Engineer",
   description:
-    "Full Stack Engineer portfolio of Nardos Regassa Tesfaye — Addis Ababa University Computer Science, building scalable web applications and end-to-end products.",
+    "Portfolio of Nardos Regassa Tesfaye — Computer Science at Addis Ababa University, Full Stack & AI Intern at Pixel Addis Solutions, AI & Solution Engineering Intern at PRIDE AI.",
 };
 
 export default function RootLayout({
@@ -33,7 +32,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geist.variable} ${pressStart2P.variable} ${silkscreen.variable}`}
+      className={`${pressStart2P.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
     >
       <body className="antialiased selection:bg-[#FFF3DD] selection:text-[#020E28]">
         {children}

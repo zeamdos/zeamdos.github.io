@@ -44,7 +44,7 @@ export const PLAYER_INFO = {
     "Building scalable, user-centered full-stack web products—from bilingual Telegram commerce platforms and static Web3Forms business sites to enterprise project management systems.",
   bio: [
     "I'm a Computer Science student at Addis Ababa University with strong JavaScript and TypeScript fundamentals and hands-on experience shipping full-stack web applications.",
-    "Currently working as a Full Stack Intern at Pixel Addis Solutions and a Solution Engineering Intern at PRIDE AI and Business Solutions, building production-ready web interfaces, APIs, and business workflows.",
+    "Currently working as a Full Stack & AI Intern at Pixel Addis Solutions and an AI & Solution Engineering Intern at PRIDE AI and Business Solutions, building production-ready web interfaces, APIs, and intelligent business workflows.",
     "Previously, I completed a 3-month Full Stack Development Internship at AppDiv Systems where I architected and built TeleGebeya from scratch around scalability, security, reliability, and mobile-first usability.",
   ],
   status: "Ready to build & ship.",
@@ -112,29 +112,29 @@ export const SKILL_GROUPS: SkillGroup[] = [
 export const EXPERIENCES: ExperienceItem[] = [
   {
     id: "pixel-addis",
-    role: "Full Stack Intern",
+    role: "Full Stack & AI Intern",
     company: "Pixel Addis Solutions",
     period: "Current",
     location: "Addis Ababa, Ethiopia",
     status: "CURRENT",
     highlights: [
-      "Developing full-stack web features across frontend interfaces and backend APIs for client-facing software products.",
+      "Developing full-stack web features and integrating AI-driven capabilities into client-facing software products.",
       "Collaborating with the engineering team to ship clean, responsive, and maintainable production code.",
     ],
-    stack: ["Next.js", "TypeScript", "React", "Node.js"],
+    stack: ["Next.js", "TypeScript", "React", "Node.js", "AI Integration"],
   },
   {
     id: "pride-ai",
-    role: "Solution Engineering Intern",
+    role: "AI & Solution Engineering Intern",
     company: "PRIDE AI and Business Solutions",
     period: "Current",
     location: "Addis Ababa, Ethiopia",
     status: "CURRENT",
     highlights: [
-      "Designing and engineering full-stack web solutions tailored to real-world business workflows and enterprise needs.",
-      "Translating client requirements into practical software prototypes, integrations, and clean system architectures.",
+      "Designing and engineering AI and full-stack software solutions tailored to real-world business workflows and enterprise needs.",
+      "Translating client requirements into practical prototypes, integrations, and clean system architectures.",
     ],
-    stack: ["Full Stack", "TypeScript", "Python", "REST APIs"],
+    stack: ["AI Solutions", "Full Stack", "TypeScript", "Python", "REST APIs"],
   },
   {
     id: "appdiv",
